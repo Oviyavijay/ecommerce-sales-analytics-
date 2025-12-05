@@ -1,4 +1,4 @@
-# 🛍️ E-Commerce Sales Analysis
+🛍️ E-Commerce Sales Analysis
 
 This project analyzes sales data from a fictional Superstore to extract insights into:
 
@@ -7,19 +7,17 @@ This project analyzes sales data from a fictional Superstore to extract insights
 - Segment-wise and Category-wise revenue
 - Profit vs Sales analysis
 
-## 📁 Folders
+📁 Folders
 - `notebooks/`: Main analysis in Jupyter Notebook
 - `data/`: Raw dataset
-- `visualizations/`: Plot screenshots (optional)
+- `visualizations/`: Plot screenshots 
 
-## 🧰 Tools Used
+🧰 Tools Used
 - Python, Pandas, Matplotlib, Seaborn
 - Jupyter Notebook
 - Git & GitHub
 
-## 📊 Sample Output
+📊 Sample Output
 ![Segment Sales](visualizations/segment_sales_plot.png)
 
----
 
-Feel free to clone or fork this repo and build your own dashboards!
